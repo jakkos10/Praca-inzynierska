@@ -64,14 +64,14 @@
      inkscape:deskcolor="#d1d1d1"
      showgrid="false"
      inkscape:zoom="0.32932107"
-     inkscape:cx="1053.683"
-     inkscape:cy="824.42342"
+     inkscape:cx="546.57906"
+     inkscape:cy="854.78891"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="1912"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer5" />
+     inkscape:current-layer="svg1" />
   <rect
      style="fill:#e5e3d2;fill-opacity:1;stroke:#000000;stroke-width:30;stroke-linecap:round;stroke-linejoin:miter;stroke-dasharray:none;stroke-opacity:1"
      id="rect1"
@@ -120,62 +120,62 @@
        xml:space="preserve"
        transform="matrix(1.1350302,0,0,1.1350302,-2012.8622,648.46398)"
        id="text6"
-       style="font-size:58.7356px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6);fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.5;stroke-linecap:round"><tspan
+       style="font-size:58.7356px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.5;stroke-linecap:round"><tspan
          x="1544.348"
          y="227.75776"
-         id="tspan8"><tspan
+         id="tspan16"><tspan
            dx="0 0 0 0 0 0 -0.99998665 0.99998856"
-           id="tspan7">Jesteś tutaj:</tspan></tspan></text>
+           id="tspan2">Jesteś tutaj:</tspan></tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(1.1350302,0,0,1.1350302,-793.89861,1392.1754)"
        id="text6-4"
-       style="font-size:58.7356px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-48);fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.5;stroke-linecap:round"><tspan
+       style="font-size:58.7356px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-48);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.5;stroke-linecap:round"><tspan
          x="1440.4024"
          y="227.75776"
-         id="tspan10"><tspan
+         id="tspan18"><tspan
            dx="0 0 0 -1.0000019 0.99999619 0 0 0 0 0 0 -1.0000019 1.0000038 0 0 0 -1.0000191"
-           id="tspan9">Aby zamknąć mapę </tspan></tspan><tspan
+           id="tspan17">Aby zamknąć mapę </tspan></tspan><tspan
          x="1466.6211"
          y="286.49336"
-         id="tspan12"><tspan
+         id="tspan20"><tspan
            dx="0 0 0 0 0 0 0 -0.99998951 0.99998856 0 -1.0000038 0.99998856 0 0 0 0 0 0 -0.99998856"
-           id="tspan11">kliknij na dowolne </tspan></tspan><tspan
+           id="tspan19">kliknij na dowolne </tspan></tspan><tspan
          x="1469.7845"
          y="345.22895"
-         id="tspan14"><tspan
+         id="tspan27"><tspan
            dx="0 0 0 0 0 0 0 -1.0000038 1.0000038 0 -0.99998856 1.0000038"
-           id="tspan13">miejsce na mapie</tspan></tspan></text>
+           id="tspan21">miejsce na mapie</tspan></tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(1.1350302,0,0,1.1350302,-797.22397,480.08089)"
        id="text6-2"
-       style="font-size:58.7356px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-4);fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.5;stroke-linecap:round"><tspan
+       style="font-size:58.7356px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-4);display:inline;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2.5;stroke-linecap:round"><tspan
          x="1423.8246"
          y="227.75776"
-         id="tspan22"><tspan
+         id="tspan29"><tspan
            dx="0 0 0 -1.0000019 0.99999619 0 0 0 0 0 0 0 0 -0.99997139 0.9999733 0 0 -1.0000191 1.0000038 0 -0.99998856"
-           id="tspan15">Aby przenieść się do </tspan></tspan><tspan
+           id="tspan28">Aby przenieść się do </tspan></tspan><tspan
          x="1455.3558"
          y="286.49336"
-         id="tspan24"><tspan
+         id="tspan31"><tspan
            dx="0 0 0 0 0 0 0 0 0 -1.0000019 0.99998856 0 0 0 0 0 0 -1.0000048 1.0000038 0 -0.99998856"
-           id="tspan23">obrotnicy kliknij na </tspan></tspan><tspan
+           id="tspan30">obrotnicy kliknij na </tspan></tspan><tspan
          x="1628.436"
          y="345.22895"
-         id="tspan26"><tspan
+         id="tspan33"><tspan
            dx="0 0 0 0 0 0 -0.99999619"
-           id="tspan25">ikonę: </tspan></tspan></text>
+           id="tspan32">ikonę: </tspan></tspan></text>
     <text
        xml:space="preserve"
        transform="translate(-461,-110)"
        id="text7"
-       style="fill:#000000;text-orientation:auto;text-align:center;-inkscape-font-specification:'Arial, Normal';font-family:Arial;font-size:120px;line-height:1;word-spacing:1px;letter-spacing:1.5px;stroke-linecap:round;stroke-width:2.5;stroke:#ffffff;writing-mode:lr-tb;direction:ltr;fill-opacity:1;white-space:pre;shape-inside:url(#rect7)" />
+       style="font-size:120px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7);display:inline;fill:#000000;fill-opacity:1;stroke:#ffffff;stroke-width:2.5;stroke-linecap:round" />
     <text
        xml:space="preserve"
        transform="translate(-461,-110)"
        id="text9"
-       style="fill:#000000;text-orientation:auto;text-align:center;-inkscape-font-specification:'Arial, Normal';font-family:Arial;font-size:66.66666667px;line-height:1;word-spacing:1px;letter-spacing:1.5px;stroke-linecap:round;stroke-width:2.5;stroke:#000000;writing-mode:lr-tb;direction:ltr;fill-opacity:1;stroke-opacity:1;white-space:pre;shape-inside:url(#rect9)" />
+       style="font-size:66.6667px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial, Normal';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect9);display:inline;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:2.5;stroke-linecap:round;stroke-opacity:1" />
     <circle
        style="fill:#f50f00;fill-opacity:1;stroke:none;stroke-width:10;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
        id="path55-1"
@@ -462,8 +462,8 @@
   <circle
      style="display:inline;fill:#128500;fill-opacity:1;stroke:#000000;stroke-width:10;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
      id="path55-5"
-     cx="1267.313"
-     cy="1540.0101"
+     cx="1280.9775"
+     cy="1544.5649"
      r="18.46736" />
   <circle
      style="display:inline;fill:#128500;fill-opacity:1;stroke:#000000;stroke-width:10;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
@@ -489,12 +489,12 @@
   </g>
   <path
      style="fill:none;fill-opacity:1;stroke:#e51400;stroke-width:10;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
-     d="m 1064.3109,1417.6894 17.4602,-23.9128"
+     d="m 1064.3109,1417.6894 21.4861,-19.3501"
      id="path58"
      sodipodi:nodetypes="cc" />
   <path
      style="fill:none;fill-opacity:1;stroke:#e51400;stroke-width:10;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
-     d="m 1064.3109,1417.6894 26.9494,9.8688"
+     d="m 1064.3109,1417.6894 23.8477,15.1097"
      id="path59"
      sodipodi:nodetypes="cc" />
 </svg>
