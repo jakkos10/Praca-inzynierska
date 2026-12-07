@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4 (86a8ad7, 2024-10-11)"
+   sodipodi:docname="informacja.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.73851712"
+     inkscape:cx="397.41801"
+     inkscape:cy="561.25984"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="482.04705"
+       y="166.54997"
+       width="197.69345"
+       height="203.10971"
+       id="rect1" />
+  </defs>
+  <g
+     inkscape:label="Warstwa 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <circle
+       style="fill:#0036ff;stroke:none;stroke-width:0.661457;stroke-linecap:round;stroke-opacity:1"
+       id="path1"
+       cx="105"
+       cy="148.5"
+       inkscape:label="path1"
+       r="50" />
+    <circle
+       style="fill:#fcfcff;fill-opacity:1;stroke:#1200ff;stroke-width:1.961;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+       id="path1-8"
+       cx="105"
+       cy="148.5"
+       inkscape:label="path1"
+       r="49.019608" />
+    <circle
+       style="fill:#1100ff;stroke:none;stroke-width:0.562238;stroke-linecap:round;stroke-opacity:1;fill-opacity:1"
+       id="path1-5"
+       cx="105"
+       cy="148.5"
+       inkscape:label="path1"
+       r="42.5" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.87268185,0,0,0.87268185,-402.02048,-21.155531)"
+       id="text1"
+       style="font-weight:bold;font-size:66.6667px;line-height:1;font-family:Arial;-inkscape-font-specification:'Arial Bold';text-align:center;letter-spacing:1.5px;word-spacing:1px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect1);fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:7.41165;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"><tspan
+         x="571.63248"
+         y="218.26777"
+         id="tspan2">i</tspan></text>
+  </g>
+</svg>
